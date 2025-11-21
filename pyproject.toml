@@ -1,5 +1,5 @@
 [project]
-name = "redis-mcp-server"
+name = "iflow-mcp_redis-mcp-server"
 version = "0.3.4"
 description = "Redis MCP Server - Model Context Protocol server for Redis"
 readme = "README.md"
